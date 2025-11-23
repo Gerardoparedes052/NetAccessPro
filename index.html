@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cargando Aplicación...</title>
+    <!--
+        Redirección inmediata a la página de inicio de sesión (login.php).
+        Esto asegura que todos los usuarios comiencen por la autenticación.
+    -->
+    <meta http-equiv="refresh" content="0;url=login.php">
+    
+    <style>
+        /* Estilos básicos para mostrar un mensaje de carga brevemente */
+        body {
+            font-family: 'Arial', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #f4f7f9;
+            color: #1e88e5;
+        }
+        .loading-message {
+            font-size: 1.5em;
+            font-weight: bold;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="loading-message">
+        Cargando sistema, por favor espere...
+    </div>
+</body>
+</html>
